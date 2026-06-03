@@ -1,0 +1,121 @@
+
+▄▀█ █▀▄ █▀█ █░█ █▀▄▀█   █▀▀ ▀█▀ █▀▄▀█   █▀ █ █▀▄▀█
+█▀█ █▄▀ █▄█ ▀▄▀ █░▀░█   █▄▄ ░█░ █░▀░█   ▄█ █ █░▀░█
+developed by xen0byt3
+==================================================================
+
+Set Hostname: SignalWarden123
+
+Select Connection Type:
+1. Ethernet
+2. WLAN
+Enter choice (1 or 2): 1
+Set IP Address (Class A only): 100.1.1.1
+Subnet Mask: 255.0.0.0
+
+▄▀█ █▀▄ █▀█ █░█ █▀▄▀█   █▀▀ ▀█▀ █▀▄▀█   █▀ █ █▀▄▀█
+█▀█ █▄▀ █▄█ ▀▄▀ █░▀░█   █▄▄ ░█░ █░▀░█   ▄█ █ █░▀░█
+developed by xen0byt3
+==================================================================
+[Active Website]
+https://www.sinrevilo.moc
+https://www.xeno-byte.moc
+https://www.gi4nt-tcr.moc
+
+Welcome to the adoVM CTM Terminal Simulator. Type 'help' for commands.
+
+SignalWarden123@adoVM-$: help
+
+adoVM Linux Commands:
+ip a                              - Shows your IP address, interfaces
+ip route                          - Shows your gateway
+hostname -I                       - Shows your IP address quickly
+ping {target_IP or website}       - Checks if a host is reachable
+traceroute {target_IP or website} - Shows the path packets take (routers/hops)
+netstat -tulnp                    - Shows open ports and running services
+nslookup  {target_IP or website}  - Converts domain to IP address
+dig {target_IP or website}        - Advanced DNS lookup
+nmap {target_IP or website}       - Scan a target
+nmap -sV {target_IP or website}   - Detect services + versions
+nmap -A {target_IP or website}    - Aggressive scan (OS + services)
+arp-scan --localnet               - Finds devices in your network (like WiFi users)
+tcpdump -i {net_con}              - Capture live network traffic
+curl {website}                    - Fetch web data (used in APIs & testing)
+wget {file_name}                  - Download log files
+nc {ip_address} {port}            - Connect to a port
+whois {ip_address}                - Get domain info (owner, registrar)
+shutdown                          - Shutdown xen0byt3@adoVM
+
+SignalWarden123@adoVM-$: ip a
+Ethernet -> 100.1.1.1
+SignalWarden123@adoVM-$: ip route
+{ip}.{address}.{hidden}.{by}.{xen0byt3}
+SignalWarden123@adoVM-$: hostname -I
+SignalWarden123 100.1.1.1
+SignalWarden123@adoVM-$: ping {target_IP}
+Reply from {target_IP}: bytes=32 time=72ms TTL=64
+Reply from {target_IP}: bytes=32 time=75ms TTL=64
+Reply from {target_IP}: bytes=32 time=14ms TTL=64
+Reply from {target_IP}: bytes=32 time=92ms TTL=64
+SignalWarden123@adoVM-$: traceroute {target_IP}
+
+traceroute to {target_IP}, 30 hops max, 60 byte packets
+
+1       192.168.1.52 (LAN Gateway)  6 ms  49 ms  94 ms
+2       192.168.1.35 (LAN Gateway)  12 ms  21 ms  43 ms
+3       10.0.3.242 (ISP Core Router)  23 ms  47 ms  46 ms
+4       10.0.4.235 (ISP Core Router)  25 ms  43 ms  53 ms
+5       10.0.5.147 (ISP Core Router)  12 ms  27 ms  95 ms
+6       191.8.192.172 (External Network)  27 ms  56 ms  113 ms
+7       132.95.142.32 (External Network)  8 ms  51 ms  59 ms
+8       149.153.255.236 (External Network)  23 ms  52 ms  70 ms
+
+Trace complete.
+SignalWarden123@adoVM-$: traceroute {target_IP}
+
+traceroute to {target_IP}, 30 hops max, 60 byte packets
+
+1       192.168.1.187 (LAN Gateway)  21 ms  33 ms  116 ms
+2       192.168.1.129 (LAN Gateway)  21 ms  34 ms  100 ms
+3       10.0.3.4 (ISP Core Router)  30 ms  53 ms  92 ms
+4       10.0.4.198 (ISP Core Router)  22 ms  31 ms  52 ms
+5       10.0.5.146 (ISP Core Router)  26 ms  33 ms  55 ms
+6       166.139.49.207 (External Network)  16 ms  51 ms  44 ms
+7       177.5.129.3 (External Network)  22 ms  43 ms  114 ms
+8       175.8.254.203 (External Network)  18 ms  29 ms  39 ms
+9       125.233.12.185 (External Network)  29 ms  53 ms  75 ms
+
+Trace complete.
+SignalWarden123@adoVM-$: nslookup {target_IP}
+Unknown host
+SignalWarden123@adoVM-$: dig {target_IP}
+; <<>> DiG 9.18.0 <<>> {target_IP}
+;; global options: +cmd
+
+;; status: NXDOMAIN
+SignalWarden123@adoVM-$: nmap {target_IP}
+Host seems down or not found.
+SignalWarden123@adoVM-$: nmap -sV {target_IP}
+Host seems down or not found.
+SignalWarden123@adoVM-$: nmap -A {target_IP}
+Host seems down or not found.
+SignalWarden123@adoVM-$: tcpdump -i {net_con}
+
+listening on {net_con}, link-type EN10MB (Ethernet), capture size 262144 bytes
+
+11:38:13 IP 192.168.1.112.22 > 192.168.1.246.22: UDP, length 75
+11:38:14 IP 192.168.1.109 > 192.168.1.58: ICMP echo request, id 4932, seq 2, length 64
+11:38:14 IP 192.168.1.156 > 192.168.1.3: ICMP echo request, id 4322, seq 3, length 64
+11:38:15 IP 192.168.1.208.443 > 192.168.1.235.443: UDP, length 35
+11:38:15 IP 192.168.1.16.3389 > 192.168.1.23.3389: Flags [S], seq 5523, win 64240, length 0
+11:38:16 IP 192.168.1.68.3389 > 192.168.1.99.3389: Flags [S], seq 3805, win 64240, length 0
+11:38:16 IP 192.168.1.12.22 > 192.168.1.132.22: UDP, length 49
+11:38:17 IP 192.168.1.39 > 192.168.1.93: ICMP echo request, id 2644, seq 8, length 64
+SignalWarden123@adoVM-$: arp-scan --localnet
+You don't have admin privileges to invoke this command
+SignalWarden123@adoVM-$: whois {ip_address}
+
+[WHOIS Lookup for {ip_address}]
+
+No match for IP address
+SignalWarden123@adoVM-$:
